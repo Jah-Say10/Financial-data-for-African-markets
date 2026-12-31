@@ -1,4 +1,4 @@
-Financial Data for African Markets
+## Financial Data for African Markets
 
 Building a foundation of African financial knowledge for Large Language Models (LLMs).
 
@@ -10,7 +10,7 @@ It brings together diverse resources, including structured financial datasets, a
 
 The ultimate goal is to support the development and evaluation of LLMs with a better understanding of African financial systems and economic realities.
 
-Repository Structure
+## Repository Structure
 
 The repository is organized into thematic folders:
 
@@ -38,7 +38,7 @@ Improve data documentation and metadata.
 Prepare resources for LLM training, fine-tuning, and evaluation.
 Reference and Citation
 
-The project is also archived on Zenodo:
+### The project is also archived on Zenodo:
 
 DOI: https://doi.org/10.5281/zenodo.25794143
 
